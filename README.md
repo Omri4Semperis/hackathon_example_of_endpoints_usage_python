@@ -1,6 +1,19 @@
 # Azure OpenAI Foundry Endpoints Demo App
 
-A console-based Python application that demonstrates how to work with Azure OpenAI Foundry endpoints using dynamic model selection, streaming support, and intelligent conversation management.
+## 🚀 TLDR for Hackathon Participants
+
+**New to LLM endpoints? Start here!**
+
+1. **Setup** (2 min): `python -m venv .venv` → activate → `pip install -r requirements.txt` → Create `.env` with your `FOUNDRY_KEY`
+2. **Run** (1 min): `python src/app.py` → Pick streaming mode → Chat!
+3. **Learn**: This app shows you how to:
+   - Connect to Azure OpenAI endpoints
+   - Dynamically select models (cheap Nano vs powerful Mini/5)
+   - Stream responses for real-time output
+   - Build multi-turn conversations
+4. **Copy this pattern** to your hackathon project for instant LLM integration!
+
+The code is production-ready. Modify `src/clients.py` for your endpoint, `src/app.py` for your logic.
 
 ## Project Overview
 
